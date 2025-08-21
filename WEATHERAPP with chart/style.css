@@ -1,0 +1,24 @@
+body{
+      background:linear-gradient(to right, deepskyblue, #0072ff);
+     color: white; 
+   height: 100vh;
+}
+#currentWeather{
+    background:rgba(255, 255, 255, 0.15);
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+  
+}
+.forecast-card{
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    padding: 10px;
+    margin: 5px;
+    width: 140px;
+    text-align: center;
+    justify-content: center;
+}
+img{
+    width: 60px;
+}
